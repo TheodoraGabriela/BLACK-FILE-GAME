@@ -1,0 +1,18 @@
+{
+  "name": "BLACK FILES",
+  "short_name": "BLACK FILES",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070b0d",
+  "theme_color": "#070b0d",
+  "description": "CASE 001 — THE MISSING SIGNAL",
+  "icons": [
+    {
+      "src": "./assets/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
