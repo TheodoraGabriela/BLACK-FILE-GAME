@@ -5,6 +5,8 @@
 
 Created by **Theodora-Gabriela Mutulescu**.
 
+[**Play the web edition**](https://theodoragabriela.github.io/BLACK-FILE-GAME/pwa/) — open directly in your browser or add it to your Home Screen.
+
 [**Download the latest version**](https://github.com/TheodoraGabriela/BLACK-FILE-GAME/releases/latest)
 
 ---
@@ -23,12 +25,13 @@ BLACK FILES is a fictional, interactive psychological-thriller investigation. Re
 
 ## How to play
 
-The investigation is presented through four connected sections:
+The investigation is presented through five connected sections:
 
 - **DESKTOP** — explore the recovered workstation, files, system notices and timestamps.
 - **PHONE** — inspect encrypted messages and interactive incoming-call sequences involving Unknown, Mara and the system.
 - **EVIDENCE** — collect nine core clues and connect them to confirm three theories.
 - **CASE FILE** — review the investigation timeline, solve two forensic puzzles and make decisions that shape the ending.
+- **TROPHIES** — review the ten possible endings, track the endings you have unlocked and check your case statistics.
 
 ## The three chapters
 
@@ -40,6 +43,10 @@ The signal has an apparent destination. A hidden relay has answered, but part of
 
 ### CHAPTER 03 — THE VOICE
 The investigation reaches a hidden partition on the local device. A voiceprint matches the device owner, a mirror protocol describes a second instance, and the origin data points back to the current device.
+
+## Web edition
+
+The browser edition is available at [BLACK FILES — Web](https://theodoragabriela.github.io/BLACK-FILE-GAME/pwa/). It can be played directly in a supported browser; installing it to the Home Screen is optional. Its progress is stored locally in that browser on that device and does not sync with the native iOS or Android builds.
 
 ## Investigation features
 
